@@ -2,7 +2,7 @@
 
 The full code from the Elite Dev News video **ElysiaJS PostgreSQL Best Practices with Bun SQL**.
 
-Video: coming soon
+Video: https://youtu.be/XkECRiFU98Q
 
 Part of the **Best Practices & Integrations** series. A small bookstore REST API (authors, books,
 orders) on [Elysia](https://elysiajs.com/) and Bun's built-in PostgreSQL client
@@ -49,7 +49,7 @@ bun run typecheck
 
 ## Chapters
 
-Video link: coming soon
+Video: https://youtu.be/XkECRiFU98Q
 
 | Chapter | Code | Run |
 | --- | --- | --- |
